@@ -982,7 +982,7 @@ Content-Type: application/json
 <script>
 // ===================== DATA =====================
 const SK = 'wiweko_v1';
-const DEFAULT_SERVER_URL = 'https://script.google.com/macros/s/AKfycbym0Yl3FwSXKMNabTPf6zzBK5QSZ8pb6Uv7uSe5BXY6Jnz_60gQmNggUQAkxkDCFu7G5g/exec';
+const DEFAULT_SERVER_URL = 'https://script.google.com/macros/s/AKfycbzTnzohK6ZvAJi6o5Z4a6OZr_lF6H--2TLri_p60L11P_l3FNSVARZzn51jdtHtkX-xow/exec';
 if (!localStorage.getItem('serverUrl')) localStorage.setItem('serverUrl', DEFAULT_SERVER_URL);
 
 // Załaduj obiekty do autocomplete przy starcie
@@ -2933,8 +2933,8 @@ function serwerPinCheck() {
 }
 
 // ===================== PIN ADMIN =====================
-const ADMIN_PIN_DEFAULT = '19980203';
-const BIURO_PIN_DEFAULT = '8105';
+const ADMIN_PIN_DEFAULT = '531572343';
+const BIURO_PIN_DEFAULT = '5152';
 function getAdminPin() { return window._cachedAdminPin || localStorage.getItem('wiweko_pin_admin') || ADMIN_PIN_DEFAULT; }
 function getBiuroPin() { return window._cachedBiuroPin || localStorage.getItem('wiweko_pin_biuro') || BIURO_PIN_DEFAULT; }
 
