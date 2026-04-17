@@ -5701,7 +5701,7 @@ function _doGeneratePDF(p) {
   doc.text('42-290 Blachownia, ul. Piastow 30/2', ML, 26);
 
   // Logo firmy
-  try { doc.addImage(LOGO_B64, 'JPEG', W - MR - 28, 6, 24, 24); } catch(e) {}
+  try { doc.addImage(LOGO_B64, 'JPEG', W - MR - 38, 4, 34, 28); } catch(e) {}
 
   // Linia pod naglowkiem
   doc.setDrawColor(RED[0], RED[1], RED[2]);
@@ -5768,11 +5768,11 @@ function _doGeneratePDF(p) {
   doc.setFont(FONT, 'bold');
   doc.setFontSize(8);
   doc.setTextColor(RED[0], RED[1], RED[2]);
-  doc.text('WIWEKO Dariusz Konieczny', ML, y);
+  doc.text('WIWEKO', ML, y);
   doc.setFont(FONT, 'normal');
   doc.setTextColor(GRAY[0], GRAY[1], GRAY[2]);
   var headerSuffix = p.typ === 'DSG' ? pl('Protokol sprawdzenia systemu detekcji gazow') : pl('Protokol przegladu i konserwacji ' + typName.toLowerCase());
-  doc.text('  |  ' + headerSuffix, ML + 32, y);
+  doc.text('  Dariusz Konieczny  |  ' + headerSuffix, ML + 14, y);
   hline(y + 2, RED[0], RED[1], RED[2], 0.5);
   y += 10;
 
